@@ -515,11 +515,17 @@ body {
 }
 
 
-.next-btn {
-  position: absolute;
-  bottom: 25px;
+.nav-btn {
+  position: fixed;
+  bottom: 50px;
   left: 50%;
   transform: translateX(-50%);
+  display: flex;
+  gap: 16px;
+  z-index: 99999;
+}
+
+.nav-btn button {
   width: 55px;
   height: 55px;
   border-radius: 50%;
@@ -527,25 +533,19 @@ body {
   font-size: 22px;
   background: #ffcc80;
   cursor: pointer;
+  
+}
+
+/* animasi tetap */
+.next-btn {
   animation: bounce 1.5s infinite;
-   z-index: 99999;
 }
 
 .prev-btn {
-  position: fixed;
-  bottom: 95px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 55px;
-  height: 55px;
-  border-radius: 50%;
-  border: none;
-  font-size: 22px;
-  background: #ffcc80;
-  cursor: pointer;
   animation: bounceUp 1.5s infinite;
-  z-index: 9999;
 }
+
+
 
 i {
   color: #c9a24d; /* emas jawa */
